@@ -1,0 +1,27 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:the_end"],
+  "ingredients": [
+    {
+      "item": "createskynvoid:void_seed"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:end_crystal",
+      "chance": 0.4
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "chance": 0.1
+    },
+    {
+      "id": "minecraft:elytra",
+      "chance": 0.0002
+    },
+    {
+      "id": "createskynvoid:void_seed",
+      "chance": 0.02
+    }
+  ]
+}

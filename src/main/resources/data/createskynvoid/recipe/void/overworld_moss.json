@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:sculk",
+      "chance": 0.6
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "chance": 0.03
+    }
+  ]
+}

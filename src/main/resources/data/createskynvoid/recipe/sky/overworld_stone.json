@@ -1,0 +1,14 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:andesite"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:asurine"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:the_nether"],
+  "ingredients": [
+    {
+      "item": "minecraft:blackstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:ancient_debris",
+      "chance": 0.005
+    },
+    {
+      "id": "minecraft:gold_nugget",
+      "chance": 0.1
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "createskynvoid:void_seed"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:diamond",
+      "chance": 0.3
+    },
+    {
+      "id": "createskynvoid:bedrock_fragment",
+      "chance": 0.05
+    },
+    {
+      "id": "createskynvoid:void_seed",
+      "chance": 0.05
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:clay"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:limestone",
+      "chance": 0.4
+    },
+    {
+      "id": "minecraft:calcite",
+      "chance": 0.2
+    }
+  ]
+}

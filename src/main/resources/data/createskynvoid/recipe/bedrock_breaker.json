@@ -1,0 +1,14 @@
+{
+  "type": "create:mechanical_crafting",
+  "pattern": ["OBOBO", "BPEPB", "ODMDO", "BPEPB", "OBOBO"],
+  "key": {
+    "O": { "item": "create:sturdy_sheet" },
+    "B": { "item": "create:brass_casing" },
+    "P": { "item": "create:precision_mechanism" },
+    "D": { "item": "minecraft:diamond" },
+    "E": { "item": "create:electron_tube" },
+    "M": { "item": "create:mechanical_drill" }
+  },
+  "result": { "id": "createskynvoid:bedrock_breaker", "count": 1 },
+  "accept_mirrored": true
+}

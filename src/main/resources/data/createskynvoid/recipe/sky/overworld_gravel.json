@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:copper_nugget",
+      "chance": 0.125
+    },
+    {
+      "id": "minecraft:flint",
+      "chance": 0.1
+    }
+  ]
+}

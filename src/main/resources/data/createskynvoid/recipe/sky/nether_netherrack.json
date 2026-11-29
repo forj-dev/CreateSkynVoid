@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:the_nether"],
+  "ingredients": [
+    {
+      "item": "minecraft:netherrack"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glowstone_dust",
+      "chance": 0.25
+    },
+    {
+      "id": "minecraft:quartz",
+      "chance": 0.1
+    }
+  ]
+}

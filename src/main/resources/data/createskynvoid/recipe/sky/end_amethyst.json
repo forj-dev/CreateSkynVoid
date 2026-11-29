@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:the_end"],
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:budding_amethyst",
+      "chance": 0.02
+    },
+    {
+      "id": "minecraft:calcite",
+      "chance": 0.25
+    }
+  ]
+}

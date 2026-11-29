@@ -1,0 +1,15 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:echo_shard",
+      "chance": 0.1
+    }
+  ]
+}

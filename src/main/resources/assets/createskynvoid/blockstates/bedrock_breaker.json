@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "facing=down,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 180
+    },
+    "facing=down,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 180
+    },
+    "facing=east,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90
+    },
+    "facing=north,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90
+    },
+    "facing=south,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker"
+    },
+    "facing=up,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker"
+    },
+    "facing=west,waterlogged=false": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,waterlogged=true": {
+      "model": "createskynvoid:block/bedrock_breaker",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:sand"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:zinc_nugget",
+      "chance": 0.125
+    },
+    {
+      "id": "minecraft:clay_ball",
+      "chance": 0.1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:nautilus_shell"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:heart_of_the_sea",
+      "chance": 0.01
+    },
+    {
+      "id": "minecraft:prismarine_shard",
+      "chance": 0.2
+    }
+  ]
+}

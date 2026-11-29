@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:redstone",
+      "chance": 0.4
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "chance": 0.05
+    }
+  ]
+}

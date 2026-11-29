@@ -1,0 +1,18 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:overworld"],
+  "ingredients": [
+    {
+      "item": "minecraft:bone_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:calcite"
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "chance": 0.15
+    }
+  ]
+}

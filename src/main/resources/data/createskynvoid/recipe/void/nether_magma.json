@@ -1,0 +1,14 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:the_nether"],
+  "ingredients": [
+    {
+      "item": "minecraft:magma_block"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:blackstone"
+    }
+  ]
+}

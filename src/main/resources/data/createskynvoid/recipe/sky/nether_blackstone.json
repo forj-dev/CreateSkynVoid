@@ -1,0 +1,14 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:the_nether"],
+  "ingredients": [
+    {
+      "item": "minecraft:blackstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:ochrum"
+    }
+  ]
+}

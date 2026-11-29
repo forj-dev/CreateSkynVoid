@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:sky_processing",
+  "dimensions": ["minecraft:the_end"],
+  "ingredients": [
+    {
+      "item": "minecraft:chorus_fruit"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:shulker_shell",
+      "chance": 0.01
+    },
+    {
+      "id": "minecraft:popped_chorus_fruit",
+      "chance": 0.15
+    }
+  ]
+}

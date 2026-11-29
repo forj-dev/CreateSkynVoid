@@ -1,0 +1,14 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:the_end"],
+  "ingredients": [
+    {
+      "item": "minecraft:cobblestone"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:end_stone"
+    }
+  ]
+}

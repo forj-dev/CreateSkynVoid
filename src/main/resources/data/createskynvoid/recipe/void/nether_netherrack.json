@@ -1,0 +1,19 @@
+{
+  "type": "createskynvoid:void_processing",
+  "dimensions": ["minecraft:the_nether"],
+  "ingredients": [
+    {
+      "item": "minecraft:netherrack"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:crimsite",
+      "chance": 0.8
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "chance": 0.15
+    }
+  ]
+}
