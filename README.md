@@ -48,6 +48,12 @@ Default thresholds (can be pushed out by 0–64 blocks in the config):
 | Nether | Y ≥ 256 | Y < 0 |
 | End | Y ≥ 256 | Y < 0 |
 
+![Sky transformation: an encased-fan rig sailing above the clouds](docs/images/sky.jpg)
+
+![Void transformation: a fan machine tunnelling beneath the world](docs/images/void.jpg)
+
+*(Using Complementary Shaders - Unbound; the tilted blocks in the image are Sable's physics structures.)*
+
 ### Bedrock Breaker
 
 * An upgraded mechanical drill; it can be mounted on contraptions and placed in a line;
@@ -57,6 +63,8 @@ Default thresholds (can be pushed out by 0–64 blocks in the config):
 * Each bedrock has a 60% chance to drop 1 Bedrock Fragment, plus another 15% chance to drop a second one (configurable).
 
 > 9 Bedrock Fragments can be crafted back into 1 Bedrock at a crafting table: it is meant for relocation and reuse, not for an infinite bedrock loop.
+
+![Bedrock Breaker mining through bedrock](docs/images/bedrock.jpg)
 
 ---
 
@@ -139,6 +147,10 @@ With JEI installed you get two separate pages:
 
 Dimension icons are shown in the middle-left of the page; hover them to see the dimension name and the exact Y threshold; hover the banner or the fan for the airflow hint.
 
+![Sky Transformation JEI page](docs/images/jei_sky.png)
+
+![Void Transformation JEI page](docs/images/jei_void.png)
+
 ---
 
 ## Configuration
@@ -185,11 +197,11 @@ This mod makes the following vanilla non-renewable resources renewable. If you d
 
 | Content to Disable | Recipe ID(s) to Override/Delete |
 | --- | --- |
-| Renewable Netherite | `createskynvoid:void_processing/nether_void_seed`<br>`createskynvoid:void_processing/nether_blackstone` |
-| Renewable Diamonds | `createskynvoid:void_processing/overworld_void_seed`<br>`createskynvoid:void_processing/overworld_coal_block` |
-| Renewable Elytra | `createskynvoid:void_processing/end_void_seed` |
-| Renewable Budding Amethyst | `createskynvoid:sky_processing/end_amethyst_block` |
-| Craftable Enchanted Golden Apple | `createskynvoid:enchanted_golden_apple` |
+| Renewable Netherite | `createskynvoid:void/nether_void_seed`<br>`createskynvoid:void/nether_blackstone` |
+| Renewable Diamonds | `createskynvoid:void/overworld_void_seed`<br>`createskynvoid:void/overworld_coal_block` |
+| Renewable Elytra | `createskynvoid:void/end_void_seed` |
+| Renewable Budding Amethyst | `createskynvoid:sky/end_amethyst` |
+| Craftable Enchanted Golden Apple | `createskynvoid:crafting/enchanted_golden_apple` |
 
 Additionally, if you want to tighten **early-game copper/zinc output**, change `skyProcessExcessDistance` from `0` to `8`–`16`: the airflow must extend farther to cross the boundary, so low-speed fans naturally stop working. This is a config-only change.
 
@@ -197,6 +209,7 @@ Additionally, if you want to tighten **early-game copper/zinc output**, change `
 
 ## Compatibility & Notes
 
+* Air currents also work on **Sable**'s physics structures.
 * Uses a Mixin on Create's `AirCurrent#getFlowLimit` to let air currents extend beyond the build height; may conflict with other mods that modify airflow logic.
 * All recipes are data-pack recipes and can be overridden or added to with a data pack; the `createskynvoid:bedrock_breakable` block tag can also be extended.
 * Custom dimensions use their own build height to calculate the thresholds.

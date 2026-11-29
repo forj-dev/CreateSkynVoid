@@ -49,6 +49,12 @@
 | 下界 | Y ≥ 256 | Y < 0 |
 | 末地 | Y ≥ 256 | Y < 0 |
 
+![天空转化：云海之上的鼓风机装置](docs/images/sky.jpg)
+
+![虚空转化：地底深处的鼓风机装置](docs/images/void.jpg)
+
+*（使用了 Complementary Shaders - Unbound 光影，图中倾斜的方块是 Sable 的物理结构）*
+
 ### 基岩破除机
 
 * 机械钻的进阶版，可装在动态结构上，也支持连续摆放；
@@ -58,6 +64,8 @@
 * 每块基岩有 60% 概率掉落 1 个基岩碎片，另有 15% 概率再掉 1 个（可配置）。
 
 > 9 个基岩碎片可以在工作台重新合成 1 块基岩：它更像是“搬运与再利用”的手段，而不是无限刷基岩的循环。
+
+![基岩破除机正在凿穿基岩](docs/images/bedrock.jpg)
 
 ---
 
@@ -140,6 +148,10 @@ O B O B O
 
 维度图标显示在页面左侧中部，悬停可查看维度名称与精确的 Y 阈值；悬停横幅或扇叶可查看气流提示。
 
+![天空转化 JEI 页面](docs/images/jei_sky.png)
+
+![虚空转化 JEI 页面](docs/images/jei_void.png)
+
 ---
 
 ## 配置
@@ -188,11 +200,11 @@ O B O B O
 
 | 想禁用的内容 | 覆盖/删除的配方 ID |
 | --- | --- |
-| 下界合金可再生 | `createskynvoid:void_processing/nether_void_seed`<br>`createskynvoid:void_processing/nether_blackstone` |
-| 钻石可再生 | `createskynvoid:void_processing/overworld_void_seed`<br>`createskynvoid:void_processing/overworld_coal_block` |
-| 鞘翅可再生 | `createskynvoid:void_processing/end_void_seed` |
-| 紫水晶母岩可再生 | `createskynvoid:sky_processing/end_amethyst_block` |
-| 附魔金苹果可合成 | `createskynvoid:enchanted_golden_apple` |
+| 下界合金可再生 | `createskynvoid:void/nether_void_seed`<br>`createskynvoid:void/nether_blackstone` |
+| 钻石可再生 | `createskynvoid:void/overworld_void_seed`<br>`createskynvoid:void/overworld_coal_block` |
+| 鞘翅可再生 | `createskynvoid:void/end_void_seed` |
+| 紫水晶母岩可再生 | `createskynvoid:sky/end_amethyst` |
+| 附魔金苹果可合成 | `createskynvoid:crafting/enchanted_golden_apple` |
 
 另外，若你想收紧**早期铜锌产量**，把 `skyProcessExcessDistance` 从 `0` 调到 `8`–`16`：
 气流必须延伸更远才能越界，低转速风扇自然失效，纯配置改动。
@@ -202,6 +214,7 @@ O B O B O
 
 ## 兼容性与说明
 
+* 本模组的气流可以在 **Sable** 的物理结构上正常工作。
 * 通过 Mixin 修改了 Create 的 `AirCurrent#getFlowLimit`，让气流可以延伸到建造高度之外；与其他改动气流逻辑的模组可能冲突。
 * 配方全部是数据包配方，可用数据包覆盖或追加；`createskynvoid:bedrock_breakable` 方块标签同样可以扩展。
 * 自定义维度会按其自身的建造高度计算阈值。
